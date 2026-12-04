@@ -22,7 +22,7 @@ class ApiConfig {
   const ApiConfig._();
 
   /// Ubah 1 baris ini untuk mengganti target backend default yang ikut ter-build ke kode.
-  static const ApiConnectionMode activeMode = ApiConnectionMode.wifiLan;
+  static const ApiConnectionMode activeMode = ApiConnectionMode.production;
 
   /// IP LAN / Wi-Fi laptop (`wlan0`) saat ini. Perbarui jika IP Wi-Fi laptop berubah.
   static const String lanHost = '192.168.18.26';
